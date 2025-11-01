@@ -1,0 +1,53 @@
+{
+  "users": {
+    "Muxammaddiyor0309": {
+      "class": "10-A",
+      "teacher": "Asatullayeva Hulkaroy"
+    }
+  },
+  "classes": {
+    "10-A": {
+      "students": [
+        "Abdujabborova Marxabon Oybek qizi",
+        "Abdukarimova Nilufarxon Murodjon qizi",
+        "Abduvaliyeva Nodiraxon Elbek qizi",
+        "Absamadov Ro'Zimuxammad Farxodjon o‘g‘li",
+        "Aminjonov Ne’matillo Axmadullo o‘g‘li",
+        "Aminjonova Shaxnozaxon Ismoiljon qizi",
+        "Anvarbekova Moxlaroyim Akromjon qizi",
+        "Anvarjonova Sarvinozxon Akmaljon qizi",
+        "Azamjonov Abdulboriy Mirodil o‘g‘li",
+        "Erkinjonov Azamatjon Javlonbek o‘g‘li",
+        "Fozilov Muhammadaziz Xayrullo o‘g‘li",
+        "G‘aniyev Bexruzbek Baxromjonovich",
+        "G‘ofurjonova Farida Baxodir qizi",
+        "G‘opurova Nilufar Qudratbek qizi",
+        "Imomnazarova Jumagul Ixvolidin qizi",
+        "Kutbidinova Rayonabegim Avazbek qizi",
+        "Mamutjonov Azizbek Maxmudjon o‘g‘li",
+        "Maripjonova Gulxayo Sherzod qizi",
+        "Maxamadaliev Muxamaddiyor Otabek o‘g‘li",
+        "Maxamatazizova Shodiyonabonu Avazbek qizi",
+        "Mashrabov Elyorbek Behzod o‘g‘li",
+        "No’monjonov Joxongir Ravshanbek o‘g‘li",
+        "Otanazarova Xumoraxon Alijon qizi",
+        "Raxmatjonova Bibirobiya Muhammad qizi",
+        "Turg’unboyev Arslonbek Furqatbek o‘g‘li",
+        "Umaraliyev Bexruzbek Azizbek o‘g‘li",
+        "Xasanboyeva Munavvar Akbarali qizi",
+        "Xasanov Dilshodbek Yoqubjon o‘g‘li",
+        "Xasanov Muxammadumar Azizbek o‘g‘li",
+        "Xursanbekova Diloromxon Xusanboy qizi",
+        "Shoxobidinova Malikaxon Sirojiddin qizi"
+      ],
+      "schedule": {
+        "Dushanba": ["Kelajak soati", "Fizika", "Geografiya", "Algebra", "Adabiyot"],
+        "Seshanba": ["Algebra", "Ingliz tili", "Kimyo", "Geografiya", "CHQBT"],
+        "Chorshanba": ["Jismoniy tarbiya", "Algebra", "Informatika", "CHQBT", "Rus til", "Ona tili"],
+        "Payshanba": ["Adabiyot", "Jaxon tarixi", "Biologiya", "Rus til (n)", "Rus til (n)", "Fizika"],
+        "Juma": ["Geometriya", "Ona tili", "Jismoniy tarbiya", "Huquq", "Informatika"],
+        "Shanba": ["Geometriya", "Kimyo", "Ingliz tili", "O'zbekiston tarixi", "Biologiya", "Tarbiya"]
+      }
+    }
+  }
+}
